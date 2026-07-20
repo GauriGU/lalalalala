@@ -1,0 +1,271 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:"Courier New",monospace;
+background:linear-gradient(135deg,#C87D87,#E8B4B8,#FFF1F2);
+overflow-x:hidden;
+color:#fff;
+}
+
+section{
+padding:80px 8%;
+text-align:center;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:rgba(200,125,135,.25);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+nav h2{
+font-family:"Courier New",monospace;
+font-size:35px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFE5E8;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.glass{
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+padding:60px;
+border-radius:25px;
+box-shadow:0 10px 40px rgba(0,0,0,.2);
+animation:fadeIn 1.5s;
+max-width:700px;
+}
+
+#typewriter{
+font-size:55px;
+font-family:"Courier New",monospace;
+font-weight:bold;
+letter-spacing:2px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+button{
+padding:14px 28px;
+border:none;
+border-radius:50px;
+background:#C87D87;
+color:white;
+cursor:pointer;
+font-size:17px;
+transition:.4s;
+font-family:"Courier New",monospace;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px #C87D87;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:35px;
+}
+
+.countdown div{
+background:rgba(255,255,255,.18);
+padding:30px;
+border-radius:20px;
+width:130px;
+backdrop-filter:blur(15px);
+transition:.4s;
+}
+
+.countdown div:hover{
+transform:translateY(-10px);
+}
+
+.countdown h1{
+font-size:45px;
+}
+
+.letter{
+margin:auto;
+max-width:850px;
+background:rgba(255,255,255,.15);
+padding:45px;
+border-radius:25px;
+line-height:2;
+font-size:19px;
+font-family:"Courier New",monospace;
+letter-spacing:1px;
+backdrop-filter:blur(10px);
+text-align:left;
+}
+
+.gallery{
+max-width:700px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+.gallery p{
+margin-top:25px;
+font-size:20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+padding:40px;
+background:rgba(255,255,255,.16);
+border-radius:20px;
+backdrop-filter:blur(15px);
+transition:.5s;
+cursor:pointer;
+font-size:19px;
+font-family:"Courier New",monospace;
+}
+
+.card:hover{
+transform:rotateY(180deg) scale(1.05);
+background:#C87D87;
+}
+
+.quiz{
+display:grid;
+gap:18px;
+max-width:500px;
+margin:35px auto;
+}
+
+#result{
+margin-top:25px;
+font-size:28px;
+}
+
+#secret{
+display:none;
+margin:auto;
+margin-top:60px;
+}
+
+.heart{
+position:fixed;
+font-size:22px;
+color:#C87D87;
+animation:float 7s linear forwards;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) scale(.2);
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) scale(1.5);
+opacity:0;
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+}
+
+#typewriter{
+font-size:40px;
+}
+
+.glass{
+padding:35px;
+}
+
+.countdown div{
+width:100px;
+padding:20px;
+}
+
+.letter{
+font-size:17px;
+}
+
+.gallery p{
+font-size:18px;
+}
+
+}
